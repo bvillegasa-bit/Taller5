@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #101827;
+
+
+}
+h2{
+    text-align: left; 
+    padding-left: 10%;
+    color:#f8fbfb; 
+}
+h3{
+    color: #f8fbfb;
+}
+h4{
+    color: #b9c4c8;
+    font-weight: bold;
+}
+
+.displayContainer{
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+.detalle{
+    display: flex;
+    background-color: #1f2937;
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedorImagen{
+    width: 25%;
+    background-color: #2b3243;
+    margin: 20px;
+    
+}
+.contenedorImagen2{
+    width: 40%;
+}
+.contenedorImagen2>img{
+    width: 100%;
+    height: 100px;
+    margin: 10px;
+}
+.contenedorImagen>img{
+    width: 100%;
+    height: 450px;
+    margin: 10px;
+}
+
+.contenedorInfo{
+    width: 100%;
+    margin: 20px;
+
+
+}
+
+.detalleID{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #1f2937;
+    width: 100%;
+}
+
+.transformaciones{
+    display: grid;
+    width: 80%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 10px;
+
+}
+.transformaciones>div{
+     border: 3px solid #1b2232; 
+     text-align: center;
+}
+.transformaciones>div>img{
+    width: 100%;
+   
+    
+}
+
+.displayContainer>button{
+    margin: 20px;
+    border-radius: 10px;
+    border: 1px solid;
+    border-color: aliceblue;
+}
+
+.displayContainer>button>a{
+    text-decoration: none;
+    color: blue;
+}
