@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Este es el detalle de cada personaje según ID">
+    <link rel="stylesheet" href="../css/styleDetalle.css">
+    <script src="../js/apiDetalle.js"></script>
+    <script src="../js/utilidades.js"></script>
+    <title>Detalle</title>
+</head>
+<body>
+    <div class="displayContainer">
+        <div>
+            <h1 style="color: white; ">DRAGON BALL API</h1>
+            <p style="color: white; ">Detalle del personaje y sus transformaciones</p>
+        </div>
+    
+    </div>
+    <div class="displayContainer">
+    <div class="detalle">
+            <div class="contenedorImagen" id="contenedorImagen">
+                
+            </div>
+            <div class="contenedorInfo">
+                <div id="info1">
+
+                </div>
+                <div class="detalleID">
+                    <div>
+                        <p style="color: #7f91a2;">BASE KI</p>
+                        <p style="color: #c2c8cc ; font-weight: bold;" id="baseKI"></p>
+                    </div>
+                    <div>
+                        <p style="color: #7f91a2; ">MAX KI</p>
+                        <p style="color: #c2c8cc ; font-weight: bold;" id="maxKI"></p>
+                    </div>
+                    <div>
+                        <p style="color: #7f91a2;">ID</p>
+                        <p style="color: #c2c8cc ; font-weight: bold;" id="id"></p>
+                    </div>
+                </div>
+                <p style="color: #c2c8cc ; text-align: justify;" id="description"></p>
+            </div>
+        </div>
+    </div>
+    
+    <div>
+        <h2>Planeta de origen</h2>
+        <div class="displayContainer">
+            <div class="detalle">
+                <div class="contenedorImagen2" id="contenedorimg2">
+                       
+                    </div>
+                <div class="contenedorInfo">
+                    <h4 id="nombrePlaneta"></h4>
+                    <p style="color: #744249; font-weight: bold;" id="estadoPlaneta"></p>
+                    <p style="color: #7387bd;  text-align: justify; " id="descriptionPlaneta">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quibusdam laudantium itaque recusandae, alias non, at accusantium numquam amet ab, inventore dolor voluptate. Dolorem reprehenderit aut alias expedita in. Placeat, obcaecati!</p>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <div>
+        <h2 id="tituloTransformaciones">Transformaciones de </h2>
+        <div class="displayContainer">
+              <div class="transformaciones" id="transformaciones">
+              
+        </div>
+    </div>
+    <div class="displayContainer">
+        <button>
+            <a href="../index.html">Regresar Al menú principal</a>
+        </button>
+    </div>
+
+    <script>
+        consumirDetalles()
+    </script>
+</body>
+</html>
